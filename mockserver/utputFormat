@@ -1,0 +1,8 @@
+HTTP/1.1 400 Bad Request
+content-type: text/plain; charset=utf-8
+version: 5.15.0
+connection: keep-alive
+content-length: 242
+
+com.fasterxml.jackson.core.JsonParseException: Unexpected character ('\' (code 92)): was expecting either valid name character (for unquoted name) or double-quote (for quoted) to start field name
+ at [Source: (String)"{\"; line: 1, column: 3]
